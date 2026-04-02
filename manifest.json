@@ -1,0 +1,16 @@
+{
+  "name": "Japan Advanced Finance Guide",
+  "short_name": "JFinance",
+  "description": "Complex tax and finance cases for expats in Japan — answered with real scenarios and an interactive decision tool.",
+  "start_url": "/japan-advanced-finance/",
+  "display": "standalone",
+  "background_color": "#111827",
+  "theme_color": "#7c3aed",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
